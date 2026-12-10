@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anaya and Kabir Wedding</title>
+<title>Nistha and Shashank Wedding</title>
 <meta name="theme-color" content="#3a0b1a">
-<meta name="description" content="You are invited to the wedding of Anaya and Kabir, 19 and 20 February 2027, Jaipur.">
+<meta name="description" content="You are invited to the wedding of Nistha and Shashank, 28 and 29 January 2027, Lucknow.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
@@ -183,37 +183,6 @@ section{position:relative}
 .arch .in .cap{position:relative;font-size:11px;letter-spacing:.36em;text-transform:uppercase;color:var(--gold-hi)}
 .arch .in .nm{position:relative;font-family:var(--display);font-style:italic;font-size:clamp(26px,4vw,36px);margin-top:4px}
 
-/* ---------- rsvp ---------- */
-.rsvp .wrap{max-width:760px}
-.rsvp{text-align:center}
-.rsvp .lead{margin:20px auto 0;max-width:42ch;color:rgba(243,230,211,.75)}
-.rsvp .by{display:block;margin-top:20px;font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold-hi)}
-form,.thanks{margin-top:clamp(36px,5vw,56px);text-align:left}
-.field{margin-bottom:34px}
-.field>label,.field>.lbl{display:block;font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold-hi);margin-bottom:10px}
-input[type=text],textarea{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(184,147,90,.7);padding:10px 0;font-family:var(--display);font-size:26px;color:#fbf0dd;border-radius:0}
-textarea{font-size:20px;min-height:84px;resize:vertical}
-input[type=text]::placeholder,textarea::placeholder{color:rgba(243,230,211,.35);font-style:italic}
-input[type=text]:focus,textarea:focus{outline:none;border-bottom-color:var(--gold-hi)}
-.err{color:#ffb1bd;font-size:13px;margin-top:8px;min-height:1em}
-.stepper{display:inline-flex;align-items:center;border:1px solid rgba(184,147,90,.7)}
-.stepper button{width:50px;height:50px;border:0;background:none;font-size:22px;cursor:pointer;color:var(--gold-hi)}
-.stepper button:hover{background:rgba(184,147,90,.18)}
-.stepper output{min-width:56px;text-align:center;font-family:var(--display);font-size:28px;font-variant-numeric:lining-nums}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chips input{position:absolute;opacity:0;pointer-events:none}
-.chips label{cursor:pointer;font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding:12px 18px;border:1px solid rgba(184,147,90,.6);color:#f3e6d3;user-select:none;transition:all .25s}
-.chips input:checked + label{background:var(--gold);border-color:var(--gold);color:var(--wine-deep)}
-.chips input:focus-visible + label{outline:1.5px solid var(--gold-hi);outline-offset:3px}
-.rsvp .submit{text-align:center;margin-top:10px}
-.thanks{display:none;text-align:center}
-.thanks h3{font-size:clamp(36px,5vw,56px);font-style:italic;font-weight:300;color:#fbf0dd}
-.thanks p{color:rgba(243,230,211,.75);margin:14px auto 24px;max-width:44ch}
-.thanks textarea{border:1px solid rgba(184,147,90,.6);padding:16px;font-size:17px;font-family:var(--body);min-height:130px;margin-bottom:22px;text-align:left;color:#f3e6d3}
-.thanks .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
-.copied{font-size:13px;color:var(--gold-hi)}
-.thanks a.edit{display:inline-block;margin-top:26px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-hi)}
-
 /* ---------- footer ---------- */
 footer{position:relative;isolation:isolate;background:var(--wine-deep);color:#f3e6d3;text-align:center;padding:clamp(70px,10vw,120px) 0 44px}
 .tag{font-family:var(--display);font-style:italic;font-weight:300;font-size:clamp(40px,9vw,120px);line-height:1.05;word-break:break-word}
@@ -228,8 +197,8 @@ footer{position:relative;isolation:isolate;background:var(--wine-deep);color:#f3
 
 /* ---------- image slots ---------- */
 .arch .in img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.th img,.sc-img img{display:block;width:100%;height:100%;object-fit:cover}
-.th svg,.sc-img svg{display:block;width:100%;height:100%}
+.th img{display:block;width:100%;height:100%;object-fit:cover}
+.th svg{display:block;width:100%;height:100%}
 .hero-grid{display:grid;gap:clamp(40px,6vw,80px);align-items:center}
 .hero-arch{background:transparent;padding:0;max-width:370px;margin-inline:auto;outline:1px solid rgba(184,147,90,.55);outline-offset:12px;box-shadow:0 40px 80px rgba(0,0,0,.4)}
 .hero-arch .in{inset:0;padding:0;display:block}
@@ -250,37 +219,6 @@ footer{position:relative;isolation:isolate;background:var(--wine-deep);color:#f3
 .sw{display:inline-block;width:11px;height:11px;border-radius:50%;margin-left:6px;border:1px solid rgba(0,0,0,.2);vertical-align:-1px}
 .sw:first-of-type{margin-left:10px}
 
-/* ---------- our story: pinned, scroll-driven horizontal gallery ---------- */
-.story{--gut:max(20px,calc((100vw - 1080px)/2));padding:0}
-.story-pin{position:relative}
-.story-sticky{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:center;gap:clamp(16px,3.4vh,38px);overflow:hidden;padding:clamp(60px,9vh,96px) 0 clamp(26px,4.5vh,46px)}
-.story-head{display:flex;justify-content:space-between;align-items:end;gap:24px;position:relative;z-index:2}
-.story-head .sec-title{font-size:clamp(34px,5.2vw,64px)}
-.story-head .sub{margin-top:8px;max-width:38ch;color:rgba(243,230,211,.72);font-size:16px}
-.story-ctl{display:flex;align-items:center;gap:18px}
-.counter{font-family:var(--display);font-size:28px;letter-spacing:.04em;color:var(--gold-hi);font-variant-numeric:lining-nums;white-space:nowrap}
-.counter small{font-size:16px;color:var(--gold)}
-.arrows{display:flex;gap:10px}
-.arrows button{width:48px;height:48px;border:1px solid rgba(184,147,90,.7);background:none;color:var(--gold-hi);cursor:pointer;font-size:20px;transition:background .3s,color .3s}
-.arrows button:hover{background:var(--gold);color:var(--wine-deep)}
-.track{display:flex;gap:26px;padding:0 var(--gut);position:relative;z-index:1;will-change:transform}
-.sc{flex:0 0 clamp(210px,min(26vw,33vh),310px);min-width:0;opacity:.45;transform:scale(.94);transition:opacity .5s,transform .5s}
-.sc.on{opacity:1;transform:none}
-.sc-img{aspect-ratio:3/4;border-radius:999px 999px 3px 3px;overflow:hidden;border:1px solid rgba(184,147,90,.7)}
-.sc-img>*{transform:scale(1.1) translateX(var(--px,0px));will-change:transform}
-.sc figcaption{margin-top:18px;text-align:center}
-.sc small{display:block;font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
-.sc b{display:block;font-family:var(--display);font-weight:400;font-style:italic;font-size:clamp(24px,3.2vh + 8px,30px);line-height:1.1;color:#fbf0dd;margin-top:6px}
-.sc span{display:block;margin-top:6px;font-size:15px;color:rgba(243,230,211,.7)}
-.story-progress{margin:0 var(--gut);height:1px;background:rgba(184,147,90,.3);position:relative;z-index:2}
-.story-progress i{position:absolute;left:0;top:-1px;height:3px;width:100%;background:var(--foil);transform-origin:left;transform:scaleX(0)}
-.story.native .story-pin{height:auto!important}
-.story.native .story-sticky{position:static;height:auto;padding:clamp(70px,10vw,130px) 0}
-.story.native .track{overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);scrollbar-width:none;padding-bottom:20px}
-.story.native .sc{scroll-snap-align:start;opacity:1;transform:none}
-.story.native .sc-img>*{transform:none}
-.story.native .story-progress{display:none}
-
 /* ---------- scroll and cursor touches ---------- */
 .topbar{position:fixed;top:0;left:0;right:0;height:2px;z-index:45;pointer-events:none}
 .topbar i{display:block;height:100%;background:var(--foil);transform-origin:left;transform:scaleX(0)}
@@ -299,7 +237,6 @@ footer{position:relative;isolation:isolate;background:var(--wine-deep);color:#f3
   .arch{order:-1;max-width:320px}
   .frame{inset:10px}
 }
-@media (max-width:820px){.story-head .sub{display:none}.counter{font-size:22px}.arrows button{width:42px;height:42px}}
 @media (max-width:480px){.sound .t{display:none}.sound{padding:11px 13px}}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -315,10 +252,10 @@ footer{position:relative;isolation:isolate;background:var(--wine-deep);color:#f3
 
 <!-- cover -->
 <div class="cover" id="cover" role="dialog" aria-label="Wedding invitation">
-  <h1><span class="n1">Anaya</span> &amp; <span class="n2">Kabir</span></h1>
+  <h1><span class="n1">Nistha</span> &amp; <span class="n2">Shashank</span></h1>
   <button class="env" id="openBtn" type="button" aria-label="Open the invitation">
     <div class="back"></div>
-    <div class="card"><span>You are invited</span><b><span class="i1" style="all:unset">A</span> &amp; <span class="i2" style="all:unset">K</span></b></div>
+    <div class="card"><span>You are invited</span><b><span class="i1" style="all:unset">N</span> &amp; <span class="i2" style="all:unset">S</span></b></div>
     <div class="front">
       <svg viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true">
         <path d="M0 0L150 112L0 200Z" fill="#7a1f3d"/><path d="M300 0L150 112L300 200Z" fill="#7a1f3d"/>
@@ -331,12 +268,12 @@ footer{position:relative;isolation:isolate;background:var(--wine-deep);color:#f3
         <path d="M0 0H300L150 116Z" fill="#8a2848"/><path d="M0 0H300L150 116Z" fill="none" stroke="#b8935a" stroke-opacity=".55" stroke-width=".8"/>
       </svg>
     </div>
-    <div class="seal" aria-hidden="true"><span class="i1">A</span></div>
+    <div class="seal" aria-hidden="true"><span class="i1">N</span></div>
   </button>
   <p class="hint">Tap the envelope to open</p>
 </div>
 
-<div class="ctls"><a class="sound" href="#rsvp"><span>RSVP</span></a><button class="sound" id="soundBtn" type="button" aria-pressed="false"><span class="eq" aria-hidden="true"><b></b><b></b><b></b></span><span class="t" id="soundTxt">Music off</span></button></div>
+<div class="ctls"><button class="sound" id="soundBtn" type="button" aria-pressed="false"><span class="eq" aria-hidden="true"><b></b><b></b><b></b></span><span class="t" id="soundTxt">Music off</span></button></div>
 
 <main id="top">
 <!-- hero -->
@@ -348,13 +285,13 @@ footer{position:relative;isolation:isolate;background:var(--wine-deep);color:#f3
     <p class="om">ॐ श्री गणेशाय नमः</p>
     <p class="shloka">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥</p>
     <p class="label together">Together with their families</p>
-    <h2 class="names" id="names"><span class="n1">Anaya</span><span class="amp foil" aria-hidden="true">&amp;</span><span class="n2">Kabir</span></h2>
+    <h2 class="names" id="names"><span class="n1">Nistha</span><span class="amp foil" aria-hidden="true">&amp;</span><span class="n2">Shashank</span></h2>
     <div class="when">
-      <div><b id="dDow">Saturday</b></div>
+      <div><b id="dDow">Friday</b></div>
       <span class="sep"></span>
-      <div><b id="dFull">20 February 2027</b></div>
+      <div><b id="dFull">29 January 2027</b></div>
       <span class="sep"></span>
-      <div><b id="cityTxt">Jaipur</b></div>
+      <div><b id="cityTxt">Lucknow</b></div>
     </div>
     <p class="label scrollcue">Scroll</p>
     </div>
@@ -369,30 +306,9 @@ footer{position:relative;isolation:isolate;background:var(--wine-deep);color:#f3
     <div class="rule" aria-hidden="true"><i></i></div>
     <p class="lead">With the blessings of the elders and the joy of two families, we request the pleasure of your company at the wedding of</p>
     <div class="pair">
-      <div class="who"><h3 class="n1">Anaya</h3><p>Daughter of<b id="brideParents"></b></p></div>
+      <div class="who"><h3 class="n1">Nistha</h3><p>Daughter of<b id="brideParents"></b></p></div>
       <div class="with">with</div>
-      <div class="who"><h3 class="n2">Kabir</h3><p>Son of<b id="groomParents"></b></p></div>
-    </div>
-  </div>
-</section>
-
-<!-- our story -->
-<section class="story dark" id="story">
-  <div class="story-pin" id="storyPin">
-    <div class="story-sticky">
-      <div class="wrap story-head">
-        <div>
-          <p class="label">How it began</p>
-          <h2 class="sec-title" style="margin-top:14px">Our <em class="foil">story</em></h2>
-          <p class="sub">Keep scrolling. The years pass by on their own.</p>
-        </div>
-        <div class="story-ctl">
-          <span class="counter" id="sCount" aria-live="polite">01 <small>/ 05</small></span>
-          <div class="arrows"><button type="button" id="sPrev" aria-label="Previous moment">&larr;</button><button type="button" id="sNext" aria-label="Next moment">&rarr;</button></div>
-        </div>
-      </div>
-      <div class="track" id="strip" role="list" aria-label="Our story"></div>
-      <div class="story-progress" aria-hidden="true"><i id="sBar"></i></div>
+      <div class="who"><h3 class="n2">Shashank</h3><p>Son of<b id="groomParents"></b></p></div>
     </div>
   </div>
 </section>
@@ -405,9 +321,9 @@ footer{position:relative;isolation:isolate;background:var(--wine-deep);color:#f3
     <p class="sub">Gently scratch the gold to reveal the day.</p>
     <div class="scratch-box" id="scratchBox">
       <div class="under">
-        <p class="small" id="scMonth">February</p>
-        <p class="big" id="scBig">20<i>·</i>02<i>·</i>2027</p>
-        <p class="day" id="scDay">Saturday</p>
+        <p class="small" id="scMonth">January</p>
+        <p class="big" id="scBig">29<i>·</i>01<i>·</i>2027</p>
+        <p class="day" id="scDay">Friday</p>
       </div>
       <canvas id="scratch" aria-label="Gold scratch card covering the wedding date"></canvas>
     </div>
@@ -448,7 +364,7 @@ footer{position:relative;isolation:isolate;background:var(--wine-deep);color:#f3
   <div class="wrap venue-grid">
     <div>
       <p class="label">Where we celebrate</p>
-      <h2 class="sec-title" id="venueName">The Marigold Courtyard</h2>
+      <h2 class="sec-title" id="venueName">IIDM Eco Resort</h2>
       <p class="addr" id="venueAddr"></p>
       <div class="facts" id="facts"></div>
       <a class="btn" id="mapsLink" href="#" target="_blank" rel="noopener">Open in Google Maps</a>
@@ -465,117 +381,63 @@ footer{position:relative;isolation:isolate;background:var(--wine-deep);color:#f3
           <g fill="#ecd5a2" opacity=".9"><path d="M136 180V146a14 14 0 0 1 28 0V180Z"/><path d="M96 180V150a8 8 0 0 1 16 0V180Z"/><path d="M188 180V150a8 8 0 0 1 16 0V180Z"/></g>
         </svg>
         <p class="cap">Venue</p>
-        <p class="nm" id="archName">The Marigold Courtyard</p>
+        <p class="nm" id="archName">IIDM Eco Resort</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- rsvp -->
-<section class="rsvp dark pad" id="rsvp">
-  <div class="wrap">
-    <p class="label">Kindly reply</p>
-    <h2 class="sec-title" style="margin-top:16px">Will you <em class="foil">join us?</em></h2>
-    <p class="lead">Tell us who is coming and which celebrations you will attend. We will prepare a message you can send us on WhatsApp.</p>
-    <span class="by" id="rsvpBy">Please reply by 31 January 2027</span>
-
-    <form id="rsvpForm" novalidate>
-      <div class="field">
-        <label for="gName">Your name</label>
-        <input type="text" id="gName" name="name" autocomplete="name" placeholder="Rohan Mehta">
-        <p class="err" id="nameErr" role="alert"></p>
-      </div>
-      <div class="field">
-        <span class="lbl" id="gcLbl">Guests in your party</span>
-        <div class="stepper" role="group" aria-labelledby="gcLbl">
-          <button type="button" id="gMinus" aria-label="One fewer guest">&minus;</button>
-          <output id="gCount" aria-live="polite">1</output>
-          <button type="button" id="gPlus" aria-label="One more guest">+</button>
-        </div>
-      </div>
-      <div class="field">
-        <span class="lbl">Celebrations you will attend</span>
-        <div class="chips" id="gEvents"></div>
-      </div>
-      <div class="field">
-        <label for="gNote">A note for the couple (optional)</label>
-        <textarea id="gNote" placeholder="Blessings, food preferences, or a little message"></textarea>
-      </div>
-      <div class="submit"><button class="btn solid" type="submit">Prepare my reply</button></div>
-    </form>
-
-    <div class="thanks" id="thanks" tabindex="-1">
-      <h3 id="thanksTitle">Thank you</h3>
-      <p>Your reply is ready. It has not been sent yet. Send it on WhatsApp, or copy it and share it however you like.</p>
-      <textarea id="msgOut" readonly aria-label="Your reply message"></textarea>
-      <div class="row">
-        <a class="btn solid" id="waLink" href="#" target="_blank" rel="noopener">Send on WhatsApp</a>
-        <button class="btn" id="copyBtn" type="button">Copy message</button>
-        <span class="copied" id="copied" role="status"></span>
-      </div>
-      <a class="edit" href="#rsvp" id="editRsvp">Edit my reply</a>
-    </div>
-  </div>
-</section>
 </main>
 
 <footer>
   <div class="wrap">
     <p class="label" style="margin-bottom:26px">Share the joy</p>
-    <p class="tag foil" id="hashtag">#AnayaWedsKabir</p>
+    <p class="tag foil" id="hashtag">#NisthaWedsShashank</p>
     <div class="rule" aria-hidden="true" style="margin-top:34px"><i></i></div>
     <div class="contacts" id="contacts"></div>
-    <p class="sign">With love and blessings, <span class="n1">Anaya</span> &amp; <span class="n2">Kabir</span></p>
+    <p class="sign">With love and blessings, <span class="n1">Nistha</span> &amp; <span class="n2">Shashank</span></p>
   </div>
 </footer>
 
 <script>
 /* ============ EDIT THIS BLOCK TO CHANGE THE WHOLE INVITE ============ */
 const C = {
-  names: ['Anaya', 'Kabir'],               // bride, groom
-  hashtag: '#AnayaWedsKabir',
+  names: ['Nistha', 'Shashank'],           // bride, groom
+  hashtag: '#NisthaWedsShashank',
   parents: {
-    bride: 'Smt. Meera Sharma & Sh. Rajesh Sharma',
-    groom: 'Smt. Sunita Verma & Sh. Anil Verma'
+    bride: 'Smt. Sangeeta Srivastava & Shri B.N. Srivastava',
+    groom: 'Smt. Suman Srivastava & Shri Shyam Nand Bahadur Srivastava'
   },
-  city: 'Jaipur',
+  city: 'Lucknow',
   // The countdown runs to this moment (India time)
-  main: { date: '2027-02-20', time: '20:30', label: 'Jaimala and Pheras' },
+  main: { date: '2027-01-29', time: '19:00', label: 'Wedding Ceremony' },
   venue: {
-    name: 'The Marigold Courtyard',
-    address: 'Amer Road, Jaipur, Rajasthan 302002',
-    mapsQuery: 'Amer Road, Jaipur, Rajasthan'
+    name: 'IIDM Eco Resort',
+    address: 'Omaxe Hazratganj, Behind Police Headquarters, Lucknow 226002',
+    mapsQuery: 'IIDM Eco Resort, Omaxe Hazratganj, Lucknow 226002',
+    // Exact Google Maps pin for the venue (used instead of mapsQuery when set)
+    mapsUrl: 'https://www.google.com/maps/place/IIDM+Eco+Resort/@26.8104938,80.994293,17z/data=!3m1!4b1!4m6!3m5!1s0x399be348ad2d3b7d:0x789e2a5165396747!8m2!3d26.810489!4d80.9968679!16s%2Fg%2F11f35900s0'
   },
   facts: [
-    ['Getting there', 'About 25 minutes from Jaipur airport. Cars can be arranged on request.'],
-    ['Stay', 'A block of rooms is held for outstation guests. Ask us when you reply.'],
+    ['Getting there', 'Omaxe Hazratganj, behind Police Headquarters, Lucknow.'],
     ['Dress', 'Festive Indian wear. Each celebration lists its own colours.']
   ],
-  rsvpBy: '31 January 2027',
-  rsvpPhone: '910000000000',               // WhatsApp number, country code first, digits only
   contacts: [
-    { name: 'Rajesh Sharma', role: 'Bride’s father', tel: '+91 00000 00000' },
-    { name: 'Anil Verma', role: 'Groom’s father', tel: '+91 00000 00001' }
+    { name: 'B.N. Srivastava', role: 'Bride’s father', tel: '+91 94151 85377' }
   ],
   // Photos: put image files beside index.html and set the paths here. Empty = illustrated artwork.
   images: { hero: '', venue: '' },          // e.g. hero: 'photos/hero.jpg'
-  story: [
-    { year: '2019', title: 'We met', text: 'Over a coffee that was meant to take ten minutes.', img: '' },
-    { year: '2021', title: 'First trip', text: 'A mountain road, a wrong turn and the best day.', img: '' },
-    { year: '2024', title: 'The proposal', text: 'One question, one ring, one very long yes.', img: '' },
-    { year: '2026', title: 'The roka', text: 'Both families, one diya and a lot of sweets.', img: '' },
-    { year: '2027', title: 'Forever', text: 'And now we would love you to be there.', img: '' }
-  ],
+  // Background music: put an audio file beside index.html and set its path, e.g. 'music/shehnai.mp3'.
+  // Empty = built-in tanpura, bansuri and tabla tune generated in the browser.
+  music: 'music/fall-in-love.mp3',
+  // Built-in tune when music is empty: 'bansuri', 'shehnai', 'santoor' or 'sitar'
+  tune: 'bansuri',
   events: [
-    { title: 'Mehendi and High Tea', date: '2027-02-19', time: '16:00', end: '19:00', place: 'Garden Lawn', art: 'mehendi', img: '',
-      dress: 'Greens and yellows', colors: ['#5f8f5a', '#e8c547'], blurb: 'Henna, chai, and long conversations in the afternoon sun.' },
-    { title: 'Sangeet Night', date: '2027-02-19', time: '20:00', end: '23:30', place: 'The Ballroom', art: 'sangeet', img: '',
-      dress: 'Glam or Indo-western', colors: ['#7a2a8f', '#c9a14a', '#1b1b1b'], blurb: 'Performances from both families, then a dance floor that does not close early.' },
-    { title: 'Haldi', date: '2027-02-20', time: '10:30', end: '12:30', place: 'Courtyard', art: 'haldi', img: '',
-      dress: 'Yellow, and clothes you can spare', colors: ['#f2b705', '#ffffff'], blurb: 'Turmeric, laughter and a great many marigold petals.' },
-    { title: 'Baraat Welcome', date: '2027-02-20', time: '18:30', end: '20:00', place: 'Main Gate', art: 'baraat', img: '',
-      dress: 'Bright and traditional', colors: ['#d6336c', '#b8935a'], blurb: 'The groom arrives with music, dhol and plenty of dancing.' },
-    { title: 'Jaimala and Pheras', date: '2027-02-20', time: '20:30', end: '23:30', place: 'Mandap Lawn', art: 'pheras', img: '',
+    { title: 'Floral Haldi', date: '2027-01-28', time: '10:00', end: '13:00', place: 'IIDM Eco Resort', art: 'haldi', img: '',
+      dress: 'Green', colors: ['#3f8f4a', '#a8d08d'], blurb: 'Turmeric, laughter and a shower of flower petals.' },
+    { title: 'Sangeet Night', date: '2027-01-28', time: '19:00', end: '23:30', place: 'IIDM Eco Resort', art: 'sangeet', img: '',
+      dress: 'Festive', colors: ['#7a2a8f', '#c9a14a'], blurb: 'Performances from both families, then a dance floor that does not close early.' },
+    { title: 'Wedding Ceremony', date: '2027-01-29', time: '19:00', end: '23:30', place: 'IIDM Eco Resort', art: 'pheras', img: '',
       dress: 'Traditional', colors: ['#9b1c3d', '#b8935a'], blurb: 'The garland exchange and the seven vows, followed by dinner.' }
   ]
 };
@@ -601,9 +463,8 @@ $('#hashtag').textContent = C.hashtag;
 $('#scMonth').textContent = MONTHS[M.m-1];
 $('#scBig').innerHTML = pad2(M.d) + '<i>·</i>' + pad2(M.m) + '<i>·</i>' + M.y;
 $('#scDay').textContent = DAYS[M.dow];
-$('#rsvpBy').textContent = 'Please reply by ' + C.rsvpBy;
 $('#venueName').textContent = C.venue.name; $('#archName').textContent = C.venue.name; $('#venueAddr').textContent = C.venue.address;
-$('#mapsLink').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(C.venue.mapsQuery);
+$('#mapsLink').href = C.venue.mapsUrl || 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(C.venue.mapsQuery);
 $('#facts').innerHTML = C.facts.map(f => '<div class="fact"><b>' + esc(f[0]) + '</b>' + esc(f[1]) + '</div>').join('');
 $('#contacts').innerHTML = C.contacts.map(c => '<div>' + esc(c.role) + '<b>' + esc(c.name) + '</b><a href="tel:' + c.tel.replace(/[^+\d]/g,'') + '">' + esc(c.tel) + '</a></div>').join('');
 
@@ -622,8 +483,6 @@ $('#evList').innerHTML = C.events.map((e, i) => {
     '<div><h3>' + esc(e.title) + '</h3><p>' + esc(e.blurb) + '</p><p class="meta"><span>' + esc(e.place) + '</span><span>Dress: ' + esc(e.dress) + sw + '</span></p></div>' +
     '<a class="ev-cal" href="' + calLink(e) + '" target="_blank" rel="noopener">Add to calendar</a></article>';
 }).join('');
-$('#gEvents').innerHTML = C.events.map((e,i) =>
-  '<span><input type="checkbox" id="ge' + i + '" value="' + esc(e.title) + '" checked><label for="ge' + i + '">' + esc(e.title) + '</label></span>').join('');
 
 /* ---------- artwork and image slots ---------- */
 const GOLD = '#b8935a', GH = '#ecd5a2';
@@ -638,13 +497,6 @@ const ART = {
   pheras: i => tile(120,150,'#2a0a16','#12040a', dotsRing(7,44,3.2,'fill="'+GOLD+'"') + '<circle r="30" fill="none" stroke="'+GOLD+'" stroke-width=".8" opacity=".6"/><path d="M0 -26C15 -9 18 5 0 20C-18 5 -15 -9 0 -26Z" fill="#f5b942"/><path d="M0 -10C7 -2 8 5 0 12C-8 5 -7 -2 0 -10Z" fill="#fff0c2"/><path d="M-14 22H14" stroke="'+GOLD+'" stroke-width="2"/>', 'p'+i)
 };
 const SL = 'fill="none" stroke="' + GH + '" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"';
-const STORY = [
-  i => tile(200,260,'#5b1530','#2a0a16','<g '+SL+'><path d="M-34 -10H30V18Q30 40 -2 40Q-34 40 -34 18Z"/><path d="M30 0H42Q54 0 54 12Q54 24 40 24H29"/><path d="M-50 48H46"/><path d="M-16 -22Q-24 -34 -14 -44M2 -22Q-6 -34 4 -44M20 -22Q12 -34 22 -44"/></g>','a'+i,1.2),
-  i => tile(200,260,'#3a1a52','#1d0d2c','<g '+SL+'><path d="M-70 50L-22 -20L4 14L26 -10L70 50Z"/><circle cx="34" cy="-42" r="14"/><path d="M-22 -20L-8 -4M26 -10L34 2"/></g>','b'+i,1.2),
-  i => tile(200,260,'#6a1833','#350a18','<g '+SL+'><circle cx="0" cy="22" r="34"/><circle cx="0" cy="22" r="27"/><path d="M-14 -22L0 -34L14 -22L8 -10H-8Z"/><path d="M-14 -22H14M0 -34V-10"/></g>','c'+i,1.2),
-  i => tile(200,260,'#7d2744','#3a0b1a','<g '+SL+'><path d="M-46 20Q-40 52 0 52Q40 52 46 20Z"/><path d="M-46 20H46"/><path d="M0 -40C14 -22 16 -8 0 6C-16 -8 -14 -22 0 -40Z"/></g>','d'+i,1.2),
-  i => tile(200,260,'#2e1a3a','#14081c','<g '+SL+'><circle cx="-18" cy="10" r="34"/><circle cx="18" cy="10" r="34"/><circle cx="0" cy="10" r="64" stroke-dasharray="1 6" opacity=".7"/></g>','e'+i,1.2)
-];
 const HERO_ART = '<svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a flower-draped mandap at dusk"><defs><linearGradient id="hSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a0b1f"/><stop offset=".55" stop-color="#8a2a4a"/><stop offset="1" stop-color="#e0955c"/></linearGradient><radialGradient id="hSun"><stop offset="0" stop-color="#ffe6a3"/><stop offset="1" stop-color="#ffb04a" stop-opacity="0"/></radialGradient></defs>' +
   '<rect width="300" height="400" fill="url(#hSky)"/>' +
   '<g fill="#fff" opacity=".75"><circle cx="40" cy="52" r="1.2"/><circle cx="92" cy="30" r="1"/><circle cx="212" cy="40" r="1.3"/><circle cx="262" cy="86" r="1"/><circle cx="24" cy="120" r="1"/><circle cx="276" cy="150" r="1.2"/><circle cx="150" cy="22" r="1.1"/></g>' +
@@ -663,51 +515,7 @@ function fill(el, src, alt, art){
 fill($('#heroArt'), C.images.hero, N1 + ' and ' + N2, HERO_ART);
 if (C.images.venue){ const v = $('#venueArt'); v.parentElement.removeAttribute('aria-hidden'); fill(v, C.images.venue, C.venue.name, v.innerHTML); }
 $$('.th').forEach(el => { const i = +el.dataset.e, e = C.events[i]; fill(el, e.img, e.title, (ART[e.art] || ART.pheras)(i)); });
-$('#strip').innerHTML = C.story.map((st, i) => '<figure class="sc" role="listitem"><div class="sc-img" data-s="' + i + '"></div><figcaption><small>' + esc(st.year) + '</small><b>' + esc(st.title) + '</b><span>' + esc(st.text) + '</span></figcaption></figure>').join('');
-$$('.sc-img').forEach(el => { const i = +el.dataset.s, st = C.story[i]; fill(el, st.img, st.title, STORY[i % STORY.length](i)); });
-/* ---------- pinned horizontal story ---------- */
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-(function(){
-  const sec = $('#story'), pin = $('#storyPin'), track = $('#strip'), bar = $('#sBar'), cnt = $('#sCount');
-  const N = C.story.length, cards = () => $$('.sc');
-  let maxX = 0, active = -1, ticking = false, native = reduceMotion;
-  if (native) sec.classList.add('native');
-  const vwid = () => document.documentElement.clientWidth;
-  function measure(){
-    if (native) return;
-    maxX = Math.max(0, track.scrollWidth - vwid());
-    pin.style.height = (Math.max(maxX * 1.4, innerHeight * 1.8) + innerHeight) + 'px';
-    update();
-  }
-  function setActive(i){
-    if (i === active) return; active = i;
-    cards().forEach((c, k) => c.classList.toggle('on', k === i));
-    cnt.innerHTML = pad2(i + 1) + ' <small>/ ' + pad2(N) + '</small>';
-  }
-  function update(){
-    ticking = false;
-    if (native) return;
-    const span = pin.offsetHeight - innerHeight, top = pin.getBoundingClientRect().top;
-    const p = span > 0 ? Math.min(1, Math.max(0, -top / span)) : 0, x = p * maxX, vw = vwid();
-    track.style.transform = 'translate3d(' + (-x) + 'px,0,0)';
-    bar.style.transform = 'scaleX(' + p + ')';
-    cards().forEach(c => { const d = c.offsetLeft + c.offsetWidth/2 - x - vw/2; c.firstElementChild.style.setProperty('--px', (-d*.035).toFixed(1) + 'px'); });
-    setActive(Math.round(p * (N - 1)));
-  }
-  function goTo(i){
-    i = Math.max(0, Math.min(N - 1, i));
-    if (native){ const c = cards()[i]; track.scrollTo({ left: c.offsetLeft - parseFloat(getComputedStyle(track).paddingLeft), behavior: 'smooth' }); return; }
-    const span = pin.offsetHeight - innerHeight;
-    window.scrollTo({ top: pin.getBoundingClientRect().top + scrollY + (i / (N - 1)) * span, behavior: 'smooth' });
-  }
-  $('#sPrev').addEventListener('click', () => goTo(active - 1));
-  $('#sNext').addEventListener('click', () => goTo(active + 1));
-  if (native) track.addEventListener('scroll', () => { const c = cards()[0]; setActive(Math.max(0, Math.min(N - 1, Math.round(track.scrollLeft / (c.offsetWidth + 26))))); }, { passive: true });
-  addEventListener('scroll', () => { if (!ticking){ ticking = true; requestAnimationFrame(update); } }, { passive: true });
-  addEventListener('resize', measure); addEventListener('load', measure);
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
-  setActive(0); measure();
-})();
 
 /* ---------- page scroll touches: top progress line and hero parallax ---------- */
 (function(){
@@ -782,43 +590,177 @@ tick(); setInterval(tick, 1000);
   size(); addEventListener('resize', size); loop();
 })();
 
-/* ---------- music (generated in the browser, no audio file) ---------- */
-let ac, master, musicOn = false, timer = 0, idx = 5;
-const RATIOS = [1, 9/8, 5/4, 3/2, 5/3];
-const SCALE = [0.5, 1, 2].flatMap(o => RATIOS.map(r => 261.63 * r * o));
-function pluck(t, f){
-  const o = ac.createOscillator(), o2 = ac.createOscillator(), g = ac.createGain(), g2 = ac.createGain();
-  o.type = 'triangle'; o2.type = 'sine'; o.frequency.value = f; o2.frequency.value = f * 2;
-  g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(.18, t + .012); g.gain.exponentialRampToValueAtTime(.0001, t + 2.6);
-  g2.gain.value = .22; o2.connect(g2); g2.connect(g); o.connect(g); g.connect(master);
-  o.start(t); o2.start(t); o.stop(t + 2.7); o2.stop(t + 2.7);
-}
-function next(){
-  if (!musicOn) return;
-  const step = [-2,-1,-1,0,1,1,2][(Math.random()*7)|0];
-  idx = Math.max(0, Math.min(SCALE.length - 1, idx + step));
-  if (Math.random() > .2) pluck(ac.currentTime + .05, SCALE[idx]);
-  timer = setTimeout(next, 620 + Math.random()*520);
-}
-function buildAudio(){
-  ac = new (window.AudioContext || window.webkitAudioContext)();
+/* ---------- music ----------
+   If C.music points to an audio file, that file loops. Otherwise one of the built-in tunes in
+   TUNES plays, generated in the browser (no audio file). Pick it with C.tune; to preview another
+   without editing, add ?tune=shehnai (or bansuri, santoor, sitar) to the page address. */
+let ac, master, musicOn = false, timer = 0, track = null;
+let NOISE, mOsc, mOsc2, mEnv, nextT = 0, cyc = 0, tanIdx = 0;
+const KEHERWA = ['dha','ge','na','ti','na','ka','dhi','na'], DADRA = ['dha','dhi','na','dha','tu','na'];
+const TUNES = {
+  // Raag Bhupali (S R G P D): bright and auspicious. Bansuri flute, tabla in keherwa.
+  bansuri: { sa: 293.66, bpm: 100, beats: 8, voice: 'bansuri', oct: 12, taal: KEHERWA, perBeat: 2, tabla: 1, mel: [
+    [[null, 8]],
+    [[4,1],[2,1],[0,1],[2,.5],[4,.5],[7,2],[4,1],[2,1]],
+    [[4,1],[7,1],[9,1],[12,1],[9,1],[7,.5],[9,.5],[7,2]],
+    [[12,1],[14,1],[12,1],[9,1],[7,1],[4,1],[7,.5],[4,.5],[2,1]],
+    [[4,1],[2,1],[0,1],[-3,1],[0,3],[null,1]] ] },
+  // Raag Yaman (N R G M# P D N): the classic slow, majestic shehnai of an Indian wedding.
+  shehnai: { sa: 277.18, bpm: 66, beats: 8, voice: 'shehnai', oct: 12, taal: KEHERWA, perBeat: 1, tabla: .7, mel: [
+    [[null, 8]],
+    [[-1,1],[2,1],[4,2],[2,1],[0,1],[-1,1],[0,1]],
+    [[4,1],[6,1],[7,2],[6,1],[4,1],[2,2]],
+    [[6,1],[9,1],[11,1],[12,2],[11,.5],[9,.5],[7,2]],
+    [[6,1],[4,1],[2,1],[4,1],[2,.5],[0,.5],[-1,1],[0,2]] ] },
+  // Raag Khamaj (S G M P D n S'): light and festive. Santoor, quick dadra rhythm.
+  santoor: { sa: 293.66, bpm: 132, beats: 6, voice: 'santoor', oct: 12, taal: DADRA, perBeat: 1, tabla: 1, mel: [
+    [[null, 6]],
+    [[4,1],[5,1],[7,1],[9,2],[7,1]],
+    [[9,1],[10,.5],[9,.5],[7,1],[5,1],[4,2]],
+    [[0,1],[4,1],[5,1],[7,1],[9,1],[12,1]],
+    [[10,1],[9,1],[7,1],[5,.5],[4,.5],[2,1],[0,1]],
+    [[4,1],[5,1],[7,1],[9,1],[12,2]],
+    [[10,1],[9,1],[7,1],[5,1],[4,1],[0,1]] ] },
+  // Raag Desh (S R M P N S' / S' n D P M G R S): romantic and warm. Sitar, keherwa.
+  sitar: { sa: 277.18, bpm: 92, beats: 8, voice: 'sitar', oct: 0, taal: KEHERWA, perBeat: 2, tabla: .9, mel: [
+    [[null, 8]],
+    [[0,1],[2,1],[5,1],[7,1],[11,2],[12,2]],
+    [[14,1],[12,1],[10,1],[9,1],[7,2],[5,1],[4,1]],
+    [[2,1],[4,.5],[2,.5],[0,1],[2,1],[5,1],[7,1],[9,.5],[7,.5],[5,1]],
+    [[4,1],[2,1],[-1,1],[0,3],[null,2]] ] }
+};
+const T = TUNES[new URLSearchParams(location.search).get('tune')] || TUNES[C.tune] || TUNES.bansuri;
+const BEAT = 60 / T.bpm, CYCLE = BEAT * T.beats;
+const st = n => T.sa * Math.pow(2, n / 12);               // semitones from Sa
+
+function buildAudio(ctx){
+  ac = ctx || new (window.AudioContext || window.webkitAudioContext)();
   master = ac.createGain(); master.gain.value = 0;
-  const dly = ac.createDelay(); dly.delayTime.value = .42; const fb = ac.createGain(); fb.gain.value = .4;
-  const lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 2200;
-  master.connect(ac.destination); master.connect(dly); dly.connect(lp); lp.connect(fb); fb.connect(dly); lp.connect(ac.destination);
-  [130.81, 196, 65.41].forEach((f,i) => {
-    const o = ac.createOscillator(), g = ac.createGain(), fl = ac.createBiquadFilter();
-    o.type = 'sawtooth'; o.frequency.value = f; fl.type = 'lowpass'; fl.frequency.value = 380; g.gain.value = i === 2 ? .045 : .024;
-    o.connect(fl); fl.connect(g); g.connect(master); o.start();
+  const dly = ac.createDelay(); dly.delayTime.value = .3; const fb = ac.createGain(); fb.gain.value = .28;
+  const lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 1800;
+  const wet = ac.createGain(); wet.gain.value = .5;
+  master.connect(ac.destination); master.connect(dly); dly.connect(lp); lp.connect(fb); fb.connect(dly); lp.connect(wet); wet.connect(ac.destination);
+  NOISE = ac.createBuffer(1, ac.sampleRate, ac.sampleRate);
+  const nd = NOISE.getChannelData(0); for (let i = 0; i < nd.length; i++) nd[i] = Math.random() * 2 - 1;
+  if (T.voice === 'bansuri' || T.voice === 'shehnai') buildWind(T.voice === 'shehnai');
+}
+// flute or shehnai: one continuous tone that glides between notes
+function buildWind(reed){
+  mEnv = ac.createGain(); mEnv.gain.value = 0;
+  mOsc = ac.createOscillator(); mOsc2 = ac.createOscillator();
+  const h2 = ac.createGain(), lfo = ac.createOscillator(), lfoG = ac.createGain();
+  if (reed){
+    mOsc.type = 'sawtooth'; mOsc2.type = 'square'; h2.gain.value = .35;
+    const bp = ac.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 1250; bp.Q.value = 1.4;
+    const lo = ac.createBiquadFilter(); lo.type = 'lowpass'; lo.frequency.value = 3400;
+    const body = ac.createGain(); body.gain.value = 2.2;
+    mOsc.connect(body); mOsc2.connect(h2); h2.connect(body); body.connect(bp); bp.connect(lo); lo.connect(mEnv);
+    lfo.frequency.value = 5.8; lfoG.gain.value = 22;
+  } else {
+    mOsc.type = 'sine'; mOsc2.type = 'triangle'; h2.gain.value = .12;
+    mOsc.connect(mEnv); mOsc2.connect(h2); h2.connect(mEnv);
+    lfo.frequency.value = 5.2; lfoG.gain.value = 14;
+  }
+  mEnv.connect(master);
+  lfo.connect(lfoG); lfoG.connect(mOsc.detune); lfoG.connect(mOsc2.detune);
+  const br = ac.createBufferSource(); br.buffer = NOISE; br.loop = true;
+  const bp2 = ac.createBiquadFilter(); bp2.type = 'bandpass'; bp2.frequency.value = reed ? 2400 : 1600; bp2.Q.value = .8;
+  const brG = ac.createGain(); brG.gain.value = reed ? .04 : .09; br.connect(bp2); bp2.connect(brG); brG.connect(mEnv);
+  [mOsc, mOsc2, lfo, br].forEach(n => n.start());
+}
+function windNote(t, f, dur){
+  const reed = T.voice === 'shehnai', pk = reed ? .16 : .17, hold = reed ? .13 : .12;
+  mOsc.frequency.setTargetAtTime(f, t, reed ? .05 : .03); mOsc2.frequency.setTargetAtTime(reed ? f : f * 2, t, reed ? .05 : .03);
+  mEnv.gain.setTargetAtTime(pk, t, .03); mEnv.gain.setTargetAtTime(hold, t + .12, .25);
+  mEnv.gain.setTargetAtTime(reed ? .07 : .04, t + dur - .07, .025);
+}
+// santoor: hammered strings, long notes played as a shimmering tremolo
+function santoorHit(t, f, amp){
+  [[1, 1], [2, .3], [3.01, .12]].forEach(([m, a]) => {
+    const o = ac.createOscillator(), g = ac.createGain(); o.type = m === 1 ? 'triangle' : 'sine'; o.frequency.value = f * m;
+    g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(amp * a, t + .003); g.gain.exponentialRampToValueAtTime(.0001, t + 1.5 / m);
+    o.connect(g); g.connect(master); o.start(t); o.stop(t + 1.6);
   });
+  click(t, 4200, .012, amp * .5);
+}
+function santoorNote(t, f, dur){
+  if (dur < BEAT * 1.5){ santoorHit(t, f, .21); santoorHit(t + Math.min(dur / 2, .14), f, .11); return; }
+  for (let x = 0, k = 0; x < dur - .05; x += .095, k++) santoorHit(t + x, f, (k % 2 ? .1 : .15) * (1 - x / dur * .5));
+}
+// sitar: buzzy plucked string with a little meend (slide) into some notes
+function sitarNote(t, f, dur, slide){
+  const o = ac.createOscillator(), bp = ac.createBiquadFilter(), lo = ac.createBiquadFilter(), g = ac.createGain(), end = t + Math.max(dur, .6) + 1.4;
+  o.type = 'sawtooth';
+  if (slide){ o.frequency.setValueAtTime(f * .944, t); o.frequency.exponentialRampToValueAtTime(f, t + .12); } else o.frequency.value = f;
+  bp.type = 'bandpass'; bp.Q.value = 2.5; bp.frequency.setValueAtTime(f * 4, t); bp.frequency.exponentialRampToValueAtTime(f * 1.6, t + .8);
+  lo.type = 'lowpass'; lo.frequency.value = 4200;
+  g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(.6, t + .004); g.gain.exponentialRampToValueAtTime(.0001, end);
+  o.connect(bp); bp.connect(lo); lo.connect(g); g.connect(master); o.start(t); o.stop(end + .05);
+  click(t, 3500, .015, .06);
+}
+function tanpura(t, f){
+  const g = ac.createGain(), fl = ac.createBiquadFilter();
+  fl.type = 'lowpass'; fl.frequency.setValueAtTime(2400, t); fl.frequency.exponentialRampToValueAtTime(500, t + 3);
+  g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(.05, t + .02); g.gain.exponentialRampToValueAtTime(.0001, t + 4.6);
+  fl.connect(g); g.connect(master);
+  [0, 4].forEach(d => { const o = ac.createOscillator(); o.type = 'sawtooth'; o.frequency.value = f; o.detune.value = d; o.connect(fl); o.start(t); o.stop(t + 4.7); });
+}
+function drum(t, f0, f1, dec, amp){
+  const o = ac.createOscillator(), g = ac.createGain();
+  o.frequency.setValueAtTime(f0, t); o.frequency.exponentialRampToValueAtTime(f1, t + dec * .6);
+  g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(amp, t + .004); g.gain.exponentialRampToValueAtTime(.0001, t + dec);
+  o.connect(g); g.connect(master); o.start(t); o.stop(t + dec + .05);
+}
+function click(t, freq, dec, amp){
+  const s = ac.createBufferSource(), f = ac.createBiquadFilter(), g = ac.createGain();
+  s.buffer = NOISE; f.type = 'bandpass'; f.frequency.value = freq; f.Q.value = 1.2;
+  g.gain.setValueAtTime(amp, t); g.gain.exponentialRampToValueAtTime(.0001, t + dec);
+  s.connect(f); f.connect(g); g.connect(master); s.start(t, Math.random() * .5); s.stop(t + dec + .02);
+}
+const dayan = (t, ring, amp) => { [[1, 1], [2.01, .4], [2.98, .2]].forEach(([m, a]) => drum(t, st(12) * m, st(12) * m, ring, amp * a)); click(t, 3000, .02, amp * .5); };
+const bayan = (t, amp) => drum(t, 120, 62, .45, amp);
+function bol(t, b, v){
+  if (b === 'dha'){ bayan(t, .32 * v); dayan(t, .5, .1 * v); }
+  else if (b === 'dhi'){ bayan(t, .26 * v); dayan(t, .3, .08 * v); }
+  else if (b === 'ge') bayan(t, .26 * v);
+  else if (b === 'na') dayan(t, .4, .09 * v);
+  else if (b === 'tu') dayan(t, .7, .07 * v);
+  else if (b === 'ti') click(t, 2600, .05, .12 * v);
+  else if (b === 'ka') click(t, 500, .06, .18 * v);
+}
+function scheduleCycle(t0, k){
+  const strings = [st(-17), st(-12), st(-12), st(-24)];
+  for (let x = 0; x < T.beats; x += 2) tanpura(t0 + x * BEAT, strings[tanIdx++ % 4]);
+  if (k > 0) for (let i = 0, n = T.beats * T.perBeat; i < n; i++) bol(t0 + i * BEAT / T.perBeat, T.taal[i % T.taal.length], T.tabla);
+  let t = t0;
+  T.mel[k % T.mel.length].forEach(([n, beats], j) => {
+    const dur = beats * BEAT;
+    if (n === null){ if (mEnv) mEnv.gain.setTargetAtTime(0, t, .08); }
+    else {
+      const f = st(n + T.oct);
+      if (T.voice === 'santoor') santoorNote(t, f, dur);
+      else if (T.voice === 'sitar') sitarNote(t, f, dur, beats >= 2 || j % 3 === 2);
+      else windNote(t, f, dur);
+    }
+    t += dur;
+  });
+}
+function pump(){
+  if (!musicOn) return;
+  while (nextT - ac.currentTime < 1.5){ scheduleCycle(nextT, cyc++); nextT += CYCLE; }
+  timer = setTimeout(pump, 400);
 }
 function label(){ $('#soundBtn').setAttribute('aria-pressed', String(musicOn)); $('#soundTxt').textContent = musicOn ? 'Music on' : 'Music off'; }
 function setMusic(on){
   try {
-    if (on){
-      if (!ac) buildAudio();
+    if (C.music){
+      if (!track){ track = new Audio(C.music); track.loop = true; track.volume = .6; }
+      if (on){ musicOn = true; track.play().catch(() => { musicOn = false; label(); }); }
+      else { musicOn = false; track.pause(); }
+    } else if (on){
+      if (!ac){ buildAudio(); nextT = ac.currentTime + .1; }
       ac.resume(); master.gain.cancelScheduledValues(ac.currentTime); master.gain.setTargetAtTime(.5, ac.currentTime, .6);
-      musicOn = true; clearTimeout(timer); next();
+      musicOn = true; clearTimeout(timer); pump();
     } else if (ac){
       musicOn = false; clearTimeout(timer); master.gain.setTargetAtTime(0, ac.currentTime, .25); setTimeout(() => { if (!musicOn) ac.suspend(); }, 900);
     }
@@ -826,7 +768,9 @@ function setMusic(on){
   label();
 }
 $('#soundBtn').addEventListener('click', () => setMusic(!musicOn));
-document.addEventListener('visibilitychange', () => { if (document.hidden && musicOn){ musicOn = false; clearTimeout(timer); ac.suspend(); label(); } });
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden && musicOn){ musicOn = false; clearTimeout(timer); if (track) track.pause(); else ac.suspend(); label(); }
+});
 
 /* ---------- cover ---------- */
 document.documentElement.classList.add('locked');
@@ -877,33 +821,6 @@ $('#openBtn').addEventListener('click', () => {
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { W = 0; paint(); });
 })();
 
-/* ---------- rsvp ---------- */
-(function(){
-  let n = 1; const out = $('#gCount');
-  $('#gMinus').addEventListener('click', () => { n = Math.max(1, n-1); out.textContent = n; });
-  $('#gPlus').addEventListener('click', () => { n = Math.min(10, n+1); out.textContent = n; });
-  $('#rsvpForm').addEventListener('submit', e => {
-    e.preventDefault();
-    const name = $('#gName').value.trim();
-    if (!name){ $('#nameErr').textContent = 'Please enter your name so we know who is replying.'; $('#gName').focus(); return; }
-    $('#nameErr').textContent = '';
-    const evs = $$('#gEvents input:checked').map(i => i.value);
-    const note = $('#gNote').value.trim();
-    let msg = 'Hello! This is ' + name + ', replying to the wedding invitation of ' + N1 + ' and ' + N2 + '.\n';
-    msg += evs.length ? 'We will be joining: ' + evs.join(', ') + '.\nGuests in our party: ' + n + '.\n' : 'Unfortunately we are unable to make it.\n';
-    if (note) msg += 'Note: ' + note + '\n';
-    $('#msgOut').value = msg.trim();
-    $('#waLink').href = 'https://wa.me/' + C.rsvpPhone + '?text=' + encodeURIComponent(msg.trim());
-    $('#thanksTitle').textContent = 'Thank you, ' + name.split(' ')[0];
-    $('#rsvpForm').style.display = 'none'; const t = $('#thanks'); t.style.display = 'block'; t.focus();
-  });
-  $('#editRsvp').addEventListener('click', e => { e.preventDefault(); $('#thanks').style.display = 'none'; $('#rsvpForm').style.display = 'block'; $('#gName').focus(); });
-  $('#copyBtn').addEventListener('click', async () => {
-    const ta = $('#msgOut'); let ok = false;
-    try { await navigator.clipboard.writeText(ta.value); ok = true; } catch (err) { try { ta.select(); ok = document.execCommand('copy'); } catch (e2) {} }
-    $('#copied').textContent = ok ? 'Copied' : 'Select the text above and copy it';
-  });
-})();
 </script>
 </body>
 </html>
