@@ -162,7 +162,9 @@ section{position:relative}
 .ev h3{font-size:clamp(32px,4vw,46px);font-style:italic;font-weight:400;color:var(--ink)}
 .ev p{margin-top:10px;color:var(--ink-dim);max-width:50ch}
 .ev .meta{margin-top:14px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.ev .meta span{white-space:nowrap}
 .ev .meta span+span::before{content:"·";padding:0 10px}
+@media (max-width:600px){.ev .meta span{display:block}.ev .meta span+span{margin-top:8px}.ev .meta span+span::before{content:none}}
 .ev-cal{font-size:11px;letter-spacing:.28em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:4px;white-space:nowrap;color:var(--wine);margin-top:8px}
 .ev-cal:hover{color:var(--gold)}
 
@@ -434,11 +436,11 @@ const C = {
   tune: 'bansuri',
   events: [
     { title: 'Floral Haldi', date: '2027-01-28', time: '10:00', end: '13:00', place: 'IIDM Eco Resort', art: 'haldi', img: '',
-      dress: 'Green', colors: ['#3f8f4a', '#a8d08d'], blurb: 'Turmeric, laughter and a shower of flower petals.' },
+      dress: 'Green', colors: ['#3f8f4a'], blurb: 'Turmeric, laughter and a shower of flower petals.' },
     { title: 'Sangeet Night', date: '2027-01-28', time: '19:00', end: '23:30', place: 'IIDM Eco Resort', art: 'sangeet', img: '',
-      dress: 'Festive', colors: ['#7a2a8f', '#c9a14a'], blurb: 'Performances from both families, then a dance floor that does not close early.' },
+      dress: 'Shimmer & Shine', blurb: 'Performances from both families, then a dance floor that does not close early.' },
     { title: 'Wedding Ceremony', date: '2027-01-29', time: '19:00', end: '23:30', place: 'IIDM Eco Resort', art: 'pheras', img: '',
-      dress: 'Traditional', colors: ['#9b1c3d', '#b8935a'], blurb: 'The garland exchange and the seven vows, followed by dinner.' }
+      dress: 'Traditional', blurb: 'The garland exchange and the seven vows, followed by dinner.' }
   ]
 };
 /* ===================================================================== */
