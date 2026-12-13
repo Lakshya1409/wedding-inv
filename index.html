@@ -118,6 +118,12 @@ section{position:relative}
 
 /* ---------- invitation ---------- */
 .invite{background:var(--paper);text-align:center}
+.invite{position:relative;isolation:isolate;overflow:hidden}
+.invite::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:url(images/couple.jpg) center 25%/cover no-repeat;opacity:.13;filter:sepia(.25);
+  -webkit-mask-image:linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent)}
+@media (min-width:700px){.invite::before{left:50%;width:560px;transform:translateX(-50%);opacity:.15;
+  -webkit-mask-image:radial-gradient(closest-side,#000 60%,transparent);mask-image:radial-gradient(closest-side,#000 60%,transparent)}}
 .invite .lead{max-width:40ch;margin:26px auto 0;font-size:clamp(17px,2vw,20px);color:var(--ink-dim)}
 .pair{display:grid;grid-template-columns:1fr auto 1fr;gap:clamp(18px,4vw,56px);align-items:center;margin-top:clamp(44px,6vw,76px)}
 .pair h3{font-size:clamp(56px,9vw,112px);font-weight:300;font-style:italic;color:var(--wine)}
